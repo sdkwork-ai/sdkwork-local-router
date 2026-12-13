@@ -82,6 +82,7 @@ Documentation Canon:
   `SUPPLY_CHAIN_SECURITY_SPEC.md`.
 
 Language-specific specs are on-demand; do not load unrelated language or framework specs.
+- Certificate/TLS/HTTPS changes: `../sdkwork-specs/CERTIFICATE_SPEC.md`, `../sdkwork-specs/NGINX_SPEC.md`, and `../sdkwork-specs/SDKWORK_WEBSERVER_SPEC.md`; generate and verify with `../sdkwork-specs/bin/cert-generate.sh` and `../sdkwork-specs/bin/cert-verify.sh`.
 
 ## Code Style Rules
 
