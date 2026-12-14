@@ -6,7 +6,6 @@
     "@sdkwork/modelkit-core": "workspace:*",
     "@sdkwork/utils": "workspace:*",
     "lucide-react": "^0.546.0",
-    "react": "^19.0.1",
     "sonner": "catalog:"
   },
   "publishConfig": {
@@ -20,5 +19,8 @@
       "import": "./src/index.ts",
       "default": "./src/index.ts"
     }
+  },
+  "peerDependencies": {
+    "react": "^19.3.0"
   }
 }
