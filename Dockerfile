@@ -45,6 +45,9 @@ RUN mkdir -p /app/data && chown appuser:appuser /app/data
 
 USER appuser
 WORKDIR /app
+COPY database /app/database
+COPY etc/oem /app/etc/oem
+ENV SDKWORK_LOCAL_ROUTER_APP_ROOT=/app
 
 EXPOSE 8080
 

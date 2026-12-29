@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-modelkit-pc": {
-      "deployApplicationId": "390908751520993280",
-      "deployApplicationUuid": "9f95a299-f56a-4e74-bef9-3275a67b7ba1"
+      "deployApplicationId": "396341398917353472",
+      "deployApplicationUuid": "c2fc1eea-60e0-45dd-843b-6f18fba53ad5"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908751558742018",
-    "deployApplicationUuid": "7db96ff6-2ed4-4c49-bb49-e7c94b45412a"
+    "deployApplicationId": "396341399030599680",
+    "deployApplicationUuid": "ccc4f891-5914-46ac-8b9a-57c6fe0a21f2"
   }
 }
