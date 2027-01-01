@@ -1,3 +1,4 @@
+import { MODEL_GATEWAY_ENDPOINTS } from '../generated/modelGatewayEndpoints';
 import {
   LOCAL_AI_PROXY_DEFAULT_CLIENT_API_KEY,
   LOCAL_AI_PROXY_DEFAULT_UPSTREAM_BASE_URL,
@@ -253,7 +254,7 @@ function createCuratedPresets(): LocalApiProxyProviderConfigPreset[] {
         name: "Qwen",
         providerId: "qwen",
         upstreamProtocol: "openai-compatible",
-        upstreamBaseUrl: "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        upstreamBaseUrl: MODEL_GATEWAY_ENDPOINTS.DASHSCOPE_COMPATIBLE_BASE_URL,
         apiKey: "",
         defaultModelId: "qwen-max",
         reasoningModelId: "qwq-plus",

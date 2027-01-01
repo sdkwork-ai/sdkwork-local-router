@@ -1,3 +1,4 @@
+import { MODEL_GATEWAY_ENDPOINTS } from '../generated/modelGatewayEndpoints';
 export interface PresetSupplier {
   name: string;
   nameEn?: string;
@@ -12,19 +13,19 @@ export const PRESET_SUPPLIERS: PresetSupplier[] = [
   { name: "OpenAI Official", nameEn: "OpenAI Official", modelId: "gpt-4o", openaiUrl: "https://api.openai.com/v1" },
   { name: "胜算云", nameEn: "ShengSuanYun", starred: true, modelId: "gpt-4o", openaiUrl: "https://api.shengsuanyun.com/v1" },
   { name: "PatewayAI", nameEn: "PatewayAI", starred: true, modelId: "gpt-4o", openaiUrl: "https://api.pateway.ai/v1" },
-  { name: "火山Agentplan", nameEn: "Volcengine Agentplan", starred: true, modelId: "doubao-pro-32k", openaiUrl: "https://ark.cn-beijing.volces.com/api/v3" },
+  { name: "火山Agentplan", nameEn: "Volcengine Agentplan", starred: true, modelId: "doubao-pro-32k", openaiUrl: MODEL_GATEWAY_ENDPOINTS.VOLCENGINE_ARK_OPENAI_BASE_URL },
   { name: "BytePlus", nameEn: "BytePlus", starred: true, modelId: "doubao-pro-32k", openaiUrl: "https://ark.byteplusapi.com/api/v3" },
-  { name: "DouBaoSeed", nameEn: "DouBaoSeed", starred: true, modelId: "doubao-pro-32k", openaiUrl: "https://ark.cn-beijing.volces.com/api/v3" },
+  { name: "DouBaoSeed", nameEn: "DouBaoSeed", starred: true, modelId: "doubao-pro-32k", openaiUrl: MODEL_GATEWAY_ENDPOINTS.VOLCENGINE_ARK_OPENAI_BASE_URL },
   { name: "Azure OpenAI", nameEn: "Azure OpenAI", modelId: "gpt-4o", openaiUrl: "https://your-resource.openai.azure.com" },
   { name: "DeepSeek", nameEn: "DeepSeek", modelId: "deepseek-chat", openaiUrl: "https://api.deepseek.com/v1" },
   { name: "Zhipu GLM", nameEn: "Zhipu GLM", modelId: "glm-4", openaiUrl: "https://open.bigmodel.cn/api/paas/v4" },
   { name: "Zhipu GLM en", nameEn: "Zhipu GLM en", modelId: "glm-4", openaiUrl: "https://open.bigmodel.cn/api/paas/v4" },
   { name: "Baidu Qianfan Coding Plan", nameEn: "Qianfan", modelId: "ernie-speed-128k", openaiUrl: "https://aip.baidubce.com/rpc/2.0/ai_custom/v1/wenxinworkshop" },
-  { name: "Bailian", nameEn: "Bailian (Qwen)", modelId: "qwen-max", openaiUrl: "https://dashscope.aliyuncs.com/compatible-mode/v1" },
+  { name: "Bailian", nameEn: "Bailian (Qwen)", modelId: "qwen-max", openaiUrl: MODEL_GATEWAY_ENDPOINTS.DASHSCOPE_COMPATIBLE_BASE_URL },
   { name: "Kimi", nameEn: "Kimi (Moonshot)", modelId: "moonshot-v1-8k", openaiUrl: "https://api.moonshot.cn/v1" },
   { name: "StepFun", nameEn: "StepFun", modelId: "step-1-8k", openaiUrl: "https://api.stepfun.com/v1" },
   { name: "StepFun en", nameEn: "StepFun en", modelId: "step-1-8k", openaiUrl: "https://api.stepfun.com/v1" },
-  { name: "ModelScope", nameEn: "ModelScope", modelId: "qwen-turbo", openaiUrl: "https://dashscope.aliyuncs.com/compatible-mode/v1" },
+  { name: "ModelScope", nameEn: "ModelScope", modelId: "qwen-turbo", openaiUrl: MODEL_GATEWAY_ENDPOINTS.DASHSCOPE_COMPATIBLE_BASE_URL },
   { name: "Longcat", nameEn: "Longcat", starred: true, modelId: "gpt-4o", openaiUrl: "https://api.longcat.cn/v1" },
   { name: "MiniMax", nameEn: "MiniMax", starred: true, modelId: "abab6.5-chat", openaiUrl: "https://api.minimax.chat/v1" },
   { name: "MiniMax en", nameEn: "MiniMax en", starred: true, modelId: "abab6.5-chat", openaiUrl: "https://api.minimax.chat/v1" },
