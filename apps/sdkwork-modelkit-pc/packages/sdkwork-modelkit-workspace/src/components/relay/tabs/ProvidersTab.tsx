@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { MODEL_GATEWAY_ENDPOINTS } from "../../../generated/modelGatewayEndpoints";
 import { Search, Plus, GripVertical, Play, Edit3, Copy, Link as LinkIcon, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { LocalRelay, ProviderData } from "../../../services/types";
@@ -60,7 +61,7 @@ export function ProvidersTab({ relay, setRelays, tools = [] }: ProvidersTabProps
       const newProvider: ProviderData = {
         ...savedData,
         id: newId,
-        endpoint: savedData.url || savedData.endpoint || "https://api.openai.com/v1",
+        endpoint: savedData.url || savedData.endpoint || MODEL_GATEWAY_ENDPOINTS.OPENAI_API_BASE_URL,
         initial: savedData.name.trim().charAt(0).toUpperCase(),
       };
 

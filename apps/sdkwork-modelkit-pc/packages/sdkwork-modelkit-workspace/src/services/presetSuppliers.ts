@@ -10,7 +10,7 @@ export interface PresetSupplier {
 }
 
 export const PRESET_SUPPLIERS: PresetSupplier[] = [
-  { name: "OpenAI Official", nameEn: "OpenAI Official", modelId: "gpt-4o", openaiUrl: "https://api.openai.com/v1" },
+  { name: "OpenAI Official", nameEn: "OpenAI Official", modelId: "gpt-4o", openaiUrl: MODEL_GATEWAY_ENDPOINTS.OPENAI_API_BASE_URL },
   { name: "胜算云", nameEn: "ShengSuanYun", starred: true, modelId: "gpt-4o", openaiUrl: "https://api.shengsuanyun.com/v1" },
   { name: "PatewayAI", nameEn: "PatewayAI", starred: true, modelId: "gpt-4o", openaiUrl: "https://api.pateway.ai/v1" },
   { name: "火山Agentplan", nameEn: "Volcengine Agentplan", starred: true, modelId: "doubao-pro-32k", openaiUrl: MODEL_GATEWAY_ENDPOINTS.VOLCENGINE_ARK_OPENAI_BASE_URL },

@@ -1,5 +1,6 @@
 import { useAppContext } from "@sdkwork/modelkit-core";
 import React, { useState, useEffect } from "react";
+import { MODEL_GATEWAY_ENDPOINTS } from "../../generated/modelGatewayEndpoints";
 import { parseDeepLink, UNIFIED_TOOLS } from "@sdkwork/modelkit-sdk-typescript";
 import {
   X,
@@ -173,13 +174,13 @@ export function DeepLinkInterceptorModal() {
                 </span>
                 <div className="flex items-center gap-1.5 mt-0.5 group/url">
                   <span className="text-text-muted font-mono text-[11px] break-all">
-                    {payload.baseUrl || "https://api.openai.com/v1"}
+                    {payload.baseUrl || MODEL_GATEWAY_ENDPOINTS.OPENAI_API_BASE_URL}
                   </span>
                   <button
                     type="button"
                     onClick={() => {
                       navigator.clipboard.writeText(
-                        payload.baseUrl || "https://api.openai.com/v1",
+                        payload.baseUrl || MODEL_GATEWAY_ENDPOINTS.OPENAI_API_BASE_URL,
                       );
                       toast.success(t("workspace:copy_baseurl_success", "API endpoint Base URL copied!"));
                     }}

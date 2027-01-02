@@ -1,5 +1,6 @@
 import { useAppContext } from "@sdkwork/modelkit-core";
 import React from "react";
+import { MODEL_GATEWAY_ENDPOINTS } from "../../generated/modelGatewayEndpoints";
 import { X, Eye, EyeOff, Copy } from "lucide-react";
 import { toast } from "sonner";
 
@@ -115,7 +116,7 @@ export function ApiKeyConfigModal({
             <div className="relative">
               <input
                 type="text"
-                placeholder="https://api.openai.com/v1"
+                placeholder={MODEL_GATEWAY_ENDPOINTS.OPENAI_API_BASE_URL}
                 value={formData.baseUrl}
                 onChange={(e) =>
                   setFormData({ ...formData, baseUrl: e.target.value })
