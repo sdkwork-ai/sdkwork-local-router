@@ -59,6 +59,6 @@ export const PRESET_SUPPLIERS: PresetSupplier[] = [
   { name: "E-FlowCode", nameEn: "E-FlowCode", modelId: "gpt-4o", openaiUrl: "https://api.eflowcode.com/v1" },
   { name: "LemonData", nameEn: "LemonData", starred: true, modelId: "gpt-4o", openaiUrl: "https://api.lemondata.cn/v1" },
   { name: "PIPELLM", nameEn: "PIPELLM", modelId: "gpt-4o", openaiUrl: "https://api.pipellm.com/v1" },
-  { name: "OpenRouter", nameEn: "OpenRouter", modelId: "anthropic/claude-3.5-sonnet", openaiUrl: "https://openrouter.ai/api/v1" },
+  { name: "OpenRouter", nameEn: "OpenRouter", modelId: "anthropic/claude-3.5-sonnet", openaiUrl: MODEL_GATEWAY_ENDPOINTS.OPENROUTER_API_BASE_URL },
   { name: "TheRouter", nameEn: "TheRouter", modelId: "gpt-4o", openaiUrl: "https://api.therouter.cn/v1" },
 ];
