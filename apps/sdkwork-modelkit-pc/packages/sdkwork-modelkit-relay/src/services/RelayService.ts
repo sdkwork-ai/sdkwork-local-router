@@ -2,7 +2,7 @@ import { IRelayService, RelayNode, PublishRelayInput } from './types';
 import { MODEL_GATEWAY_ENDPOINTS } from '../generated/modelGatewayEndpoints';
 
 let mockRelayList: RelayNode[] = [
-  { id: 1, name: 'DeepSeek Official', category: 'Official', url: 'https://api.deepseek.com', desc: 'DeepSeek V3/R1 official fast API, supports powerful reasoning.', latency: '45ms', free: true, banner: 'from-blue-600 to-indigo-800', screenshots: [] },
+  { id: 1, name: 'DeepSeek Official', category: 'Official', url: MODEL_GATEWAY_ENDPOINTS.DEEPSEEK_API_ORIGIN, desc: 'DeepSeek V3/R1 official fast API, supports powerful reasoning.', latency: '45ms', free: true, banner: 'from-blue-600 to-indigo-800', screenshots: [] },
   { id: 2, name: 'SiliconFlow', category: 'Official', url: 'https://siliconflow.cn', desc: 'SiliconFlow. High performance inference service for open source models.', latency: '30ms', free: true, banner: 'from-emerald-500 to-teal-700', screenshots: [] },
   { id: 3, name: 'Anthropic', category: 'Official', url: MODEL_GATEWAY_ENDPOINTS.ANTHROPIC_API_ORIGIN, desc: 'Claude 3.5 family official endpoint, smart and fast.', latency: '120ms', free: false, banner: 'from-orange-500 to-red-700', screenshots: [] },
   { id: 4, name: 'GeekSpace', category: 'LLM', url: 'https://geekspace.cloud', desc: 'Stable and high-availability multi-model aggregation API proxy service.', latency: '85ms', free: false, banner: 'from-purple-500 to-fuchsia-700', screenshots: [] },
